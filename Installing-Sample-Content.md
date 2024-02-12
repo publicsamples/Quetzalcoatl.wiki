@@ -1,4 +1,4 @@
-Since there's been some confusion about the sample install process, here's a step by step guide to getting up and running with Quetzalcoatl v0.5.  If you have any questions about this don't hesitate to [get in touch](mailto:modularsamples@gmail.com).
+Quetzalcoatl uses samples to generate sound. Before the plugin will work the sample content must be installed in an appropriate location. Follow the instructions below to get the synth up and running. If you have any questions about this don't hesitate to [get in touch](mailto:modularsamples@gmail.com).
 
 # Samples
 
