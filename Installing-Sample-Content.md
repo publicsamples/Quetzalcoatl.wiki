@@ -2,7 +2,7 @@ Quetzalcoatl uses samples to generate sound. Before the plugin will work the sam
 
 # Samples
 
-1. Download the sample files [here](https://github.com/publicsamples/Quetzalcoatl/releases/download/0.5.0/QSamples.zip))
+1. Download the sample files [here](https://github.com/publicsamples/Quetzalcoatl/releases/download/0.5.0/QSamples.zip)
 
 2. Extract the zips to a folder on your computer. Any folder will work.
 
