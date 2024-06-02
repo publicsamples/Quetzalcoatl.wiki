@@ -114,7 +114,7 @@ A multistage delay FX
 
 Load and manage sample files.
 
-
+![Sample Loading](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/waves.png)
 ## Mod A 
 
 ![Mod A](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/modA.png)
