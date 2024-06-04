@@ -4,9 +4,12 @@ https://github.com/publicsamples/Quetzalcoatl/releases
 
 ## MacOS
 
-* Download and extract the two zip files below and extract the installer package (Use Keka of The Unarchiver to extract).
-
+* Download and extract the Mac & content zip files below 
 * Run the installer
+* Copy the Quetzalcoatl content folder to Library/Application Support/modularsamples/
+* Load the plugin and click on the presets button
+* Click on "Change sample folder location" and select the sample folder found at  Library/Application Support/modularsamples/Quetzalcoatl/Samples
+* Restart the plugin
 
 ## Linux
 
