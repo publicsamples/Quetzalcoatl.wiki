@@ -2,9 +2,9 @@
 
 - Clone or fork this repository
 - Open with [HISE](https://github.com/christophhart/HISE/tree/develop) (see the readme for build instructions)
-- Download the [sample content](https://github.com/publicsamples/Quetzalcoatl/releases/download/0.5.3/QSamples.zip)
+- Download the [sample content](https://github.com/publicsamples/Quetzalcoatl/releases/)
 - Copy the sample folder to Quetzalcoatl-main/Quetzalcoatl/Samples
-- Open the project in HISE (note the Quetzalcoatl-EX project is the expanded, commercial version, you should ignore this if you don't have these samples)
+- Open the project in HISE
 - Load Quetzalcoatl.xml
 
 # Modifications?
