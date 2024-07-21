@@ -1,10 +1,7 @@
-Download plugins here:
+Download plugins & content here:
 
 https://github.com/publicsamples/Quetzalcoatl/releases
 
-And content here:
-
-https://github.com/publicsamples/Quetzalcoatl/releases/tag/0.6.1
 
 ## MacOS
 
