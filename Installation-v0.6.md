@@ -1,31 +1,13 @@
-Download plugins & content here:
+1. Download plugins & content [here](https://github.com/publicsamples/Quetzalcoatl/releases)
+2. Extract the plugin zip and copy the plugin to your VST/AU folder 
+3. Launch Quetzalcoatl in you DAW
+4. When prompted install the [Quetzalcoatl_0_6_1_Samples.hr1 content file](https://github.com/publicsamples/Quetzalcoatl/releases/download/0.6.5.1/Quetzalcoatl_0_6_1_Samples.hr1)
+5. Restart the plugin 
+6. Install any additional expansions by pressing the load button in the files section of the plugin 
 
-https://github.com/publicsamples/Quetzalcoatl/releases
+If you are not promoted to install the .hr1 file at stage 4, try deleting the content folder of the previous version. See below for location.
 
+Mac: Library/Application Support/modularsamples/Quetzalcoatl/
+Windows: C:\ProgramData\modularsamples\Quetzalcoatl
+Linux: Home/.config/modularsamples/Quetzalcoatl/Samples
 
-## MacOS
-
-* Download and extract the Mac & content zip files  
-* Run the installer
-* Copy the Quetzalcoatl content folder to Library/Application Support/modularsamples/
-* Load the plugin and click on the presets button
-* Click on "Change sample folder location" and select the sample folder found at Library/Application Support/modularsamples/Quetzalcoatl/Samples
-* Restart the plugin
-
-## Linux
-
-* Download and extract the Linux VST3 and content packages
-* Place Quetzalcoatl.vst3 in your usual vst3 folder
-* Extract the content to Home/.config/modularsamples/
-* Load the plugin and click on the presets button
-* Click on "Change sample folder location" and select the sample folder found at Home/.config/modularsamples/Quetzalcoatl/Samples
-* Restart the plugin
-
-## Windows
-
-* Download and extract the Windows VST3 and content packages
-* Place Quetzalcoatl.vst3 in to C:\Program Files\Common Files\VST3
-* Place the content in C:\ProgramData\modularsamples\
-* Load the plugin and click on the presets button
-* Click on "Change sample folder location" and select the sample folder found at C:\ProgramData\modularsamples\Quetzalcoatl\Samples
-* Restart the plugin
