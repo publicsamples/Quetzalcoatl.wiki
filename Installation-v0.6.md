@@ -15,6 +15,8 @@ Linux: Home/.config/modularsamples/Quetzalcoatl/Samples/Expansions
 If you are not promoted to install the .hr1 file at stage 4, try deleting the content folder of the previous version. See below for location.
 
 Mac: Library/Application Support/modularsamples/Quetzalcoatl/
+
 Windows: C:\ProgramData\modularsamples\Quetzalcoatl
+
 Linux: Home/.config/modularsamples/Quetzalcoatl/Samples
 
