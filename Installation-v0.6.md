@@ -1,13 +1,13 @@
 1. Download plugins & content [here](https://github.com/publicsamples/Quetzalcoatl/releases)
 2. Extract the plugin zip and copy the plugin to your VST/AU folder 
 
-**Mac VST3**: Library/Application Support/Audio/Plug-Ins/VST3/
+> > > **Mac VST3**: Library/Application Support/Audio/Plug-Ins/VST3/
 
-**Mac Audio Unit**: Library/Application Support/Audio/Plug-Ins/Components/
+> > > **Mac Audio Unit**: Library/Application Support/Audio/Plug-Ins/Components/
 
-**Windows**: C:\Program Files\Common Files\VST3
+> > > **Windows**: C:\Program Files\Common Files\VST3
 
-**Linux**: User/Home/vst3
+> > > **Linux**: User/Home/vst3
 
 
 3. Launch Quetzalcoatl in you DAW
