@@ -5,7 +5,9 @@
 5. Install any additional expansions by extracting the zip and copying the contents to:
 
 Mac: Library/Application Support/modularsamples/Quetzalcoatl/Expansions
+
 Windows: C:\ProgramData\modularsamples\Quetzalcoatl\Expansions
+
 Linux: Home/.config/modularsamples/Quetzalcoatl/Samples/Expansions
 
 6. Restart the plugin 
