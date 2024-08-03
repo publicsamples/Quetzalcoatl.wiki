@@ -1,6 +1,6 @@
 ### Install
 
-_Before installing be sure to backup any presets you might have created._
+_Before installing be sure to [back up any](https://github.com/publicsamples/Quetzalcoatl/wiki/Backing-up-custom-presets) you might have created._
 
 **Mac**
 
