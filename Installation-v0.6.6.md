@@ -4,7 +4,7 @@ _Before installing be sure to backup any presets you might have created._
 
 **Mac**
 
-1. Download these two multipart zips. [One](https://github.com/publicsamples/Quetzalcoatl/releases/download/0.6.6/Quetzalcoatl.Mac.VTS3.zip.001) & [Two](https://github.com/publicsamples/Quetzalcoatl/releases/download/0.6.6/Quetzalcoatl.Mac.VTS3.zip.002).
+1. Download these two multipart zips. [One](https://github.com/publicsamples/Quetzalcoatl/releases/download/0.6.6/Quetzalcoatl.Mac.AU.VST3.zip.001) & [Two](https://github.com/publicsamples/Quetzalcoatl/releases/download/0.6.6/Quetzalcoatl.Mac.AU.VST3.zip.002).
 2. Extract them with [the Unarchiver](https://theunarchiver.com/)
 3. Open the install package by right clicking and selecting open. A warning will pop that looks like this:
 
@@ -15,7 +15,7 @@ _Before installing be sure to backup any presets you might have created._
 
 **Windows**
 
-1. Download plugins & content 
+1. Download [plugin](https://github.com/publicsamples/Quetzalcoatl/releases/download/0.6.6/Quetzalcoatl.VST3.WIN.zip) & [content file](https://github.com/publicsamples/Quetzalcoatl/releases/download/0.6.6/Quetzalcoatl_0_6_6_Samples.hr1)
 2. Extract the plugin zip and copy the plugin to C:\Program Files\Common Files\VST3
 3. Launch Quetzalcoatl in you DAW
 4. When prompted install the Quetzalcoatl_0_6_6_Samples.hr1 content file by pressing Install Samples
