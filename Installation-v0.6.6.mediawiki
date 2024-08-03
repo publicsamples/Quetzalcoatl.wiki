@@ -6,7 +6,7 @@ _Before installing be sure to backup any presets you might have created._
 
 1. Download these two multipart zips. [One](https://github.com/publicsamples/Quetzalcoatl/releases/download/0.6.6/Quetzalcoatl.Mac.AU.VST3.zip.001) & [Two](https://github.com/publicsamples/Quetzalcoatl/releases/download/0.6.6/Quetzalcoatl.Mac.AU.VST3.zip.002).
 2. Extract them with [the Unarchiver](https://theunarchiver.com/)
-3. Open the install package by right clicking and selecting open. A warning will pop that looks like this:
+3. Open the install package by right clicking and selecting open. A warning will pop up that looks like this*:
 
 
 <img width="262" alt="Screenshot 2024-08-02 at 10 27 05" src="https://github.com/user-attachments/assets/98713948-d709-4573-aecc-80f950b76c03">
@@ -38,3 +38,4 @@ _Note: Mac users can ignore this as the package includes all the expansions._
 
 4. Restart the plugin
 
+*
