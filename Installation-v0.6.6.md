@@ -23,7 +23,7 @@ _Before installing be sure to backup any presets you might have created._
 
 **Linux**
 
-Coming soon. See [here](https://github.com/publicsamples/Quetzalcoatl/releases/tag/0.6.5.1]) for an earlier release
+Coming soon. See [here](https://github.com/publicsamples/Quetzalcoatl/releases/tag/0.6.5.1) for an earlier release
 
 **Expansions**
 
