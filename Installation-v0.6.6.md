@@ -1,5 +1,7 @@
 ### Install
 
+_Before installing be sure to backup any presets you might have created._
+
 **Mac**
 
 1. Download these two multipart zips. [One](https://github.com/publicsamples/Quetzalcoatl/releases/download/0.6.6/Quetzalcoatl.Mac.VTS3.zip.001) & [Two](https://github.com/publicsamples/Quetzalcoatl/releases/download/0.6.6/Quetzalcoatl.Mac.VTS3.zip.002).
