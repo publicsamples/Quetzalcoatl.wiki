@@ -10,8 +10,6 @@ In Quetzalcoatl, one of these voices is called a stage.
 
 Apply several different crossfading and layering effects to the 8 voices. 
 
-Controls:
-
 * **X-fade** - crossfade between the voices
 * **Fade Mode** - Select one of five x-fade modes
 * **Stages** - Select between 8, 4 & 2 active voices*
@@ -34,7 +32,7 @@ Use the stages menu to switch between pages.
 ![Tuning](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/tuning.png)
 
 * **Tuning** - The 8 sliders control the pitch of a single voice
-* **Pitch mode** - Select one of several pitch modes. These will lock (or not**) the pitch of the voice to  a particular scale or tuning. 
+* **Pitch mode** - Select one of several pitch modes. These will lock (or not**) the pitch of the voice to a particular scale or tuning. When this is set to "off" CPU use will be decreased significantly. 
 * **Offset** - Offsets the relative position of each of the tuning sliders
 * **Mod** - Applies modulation to the offset value
 * **Vel** - Applies velocity modulation to the offset value
@@ -42,6 +40,7 @@ Use the stages menu to switch between pages.
 * **Trk** - Applies keyboard tracking to the offset value
 * **Mod 1-8** - Per stage modulation 
 * **Glide 1-8** - per stage glide
+* **Transpose** - Transposes stages by semi-tone. Values are updated on next keypress. These controls work even if pitch mode is set to off.  
 
 [Video Tutorial.](https://youtu.be/v_gF-LrZJuo?si=un0xif8Uw_ax58Oy)
 
@@ -59,7 +58,7 @@ Use the stages menu to switch between pages.
 ![Filter](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/filter.png)
 
 * **Cutoff** - The 8 sliders control the cutoff of a single voice
-* **Mode** - Select between low pass, high pass, band pass, all pass, ring mod & fold filter modes
+* **Mode** - Select between low pass, high pass, band pass, all pass, ring mod & fold filter modes. When set to off CPU usage will be reduced
 * **Offset** - Offsets the relative position of each of the cutoff sliders
 * **Mod** - Applies Modulation to the cutoff offset
 * **Vel** - Applies velocity modulation to the offset value
@@ -137,6 +136,7 @@ Load and manage sample files.
 
 Polyphonic modulators start with each key press.
 
+* **On/Off** - Turns the modulator on or off. Disabling poly mods can significantly reduce CPU usage.
 * **Tempo** - set the tempo of the step and LFO modulators 
 * **Div **- Divide the tempo rate
 * **Modę** - switch between step, table and envelope modes
@@ -147,6 +147,7 @@ Polyphonic modulators start with each key press.
 
 ![Mod B](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/ModB.png)
 
+* **On/Off** - Turns the modulator on or off. Disabling mono mods can somewhat reduce CPU usage.
 * **Tempo** - set the tempo of the step and LFO modulators 
 * **Div **- Divide the tempo rate
 * **Modę** - switch between step and table modes
