@@ -4,8 +4,11 @@
 2. Extract the plugin zip and copy the plugin to your usual VST, or Audio Unit folder
 
 **Mac VST3**: Library/Application Support/Audio/Plug-Ins/VST3/
+
 **Mac Audio Unit**: Library/Application Support/Audio/Plug-Ins/Components/
+
 **Windows**: C:\Program Files\Common Files\VST3
+
 **Linux**: User/Home/vst3
 
 3. Launch Quetzalcoatl in you DAW
