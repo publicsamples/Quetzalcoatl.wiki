@@ -11,10 +11,6 @@
 **Expansions**
 
 1. Download one or more of the expansion packs (hr1 & hr2 files form a single pack)
-2. Click on the load button in the top left hand corner
-
-<img width="544" alt="Screenshot 2024-08-02 at 13 32 31" src="https://github.com/user-attachments/assets/35946c5b-d290-486f-9074-7edce1b20248">
-
+2. Click on the Load Expansion button in the top left hand corner
 3. Select an expansion to load it. Repeat to install more packs. (progress is displayed on blue bar the pops up at the bottom of the screen. If the load dialogue doesn't disappear straight away, don't worry just close it down).
-
 4. Restart the plugin
