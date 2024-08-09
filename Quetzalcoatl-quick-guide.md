@@ -19,6 +19,7 @@ Controls:
 * **AT** - Applies channel aftertouch the x-fade
 * **Trk** - Applies keyboard tracking to the x-fade
 
+[Video Tutorial.](https://youtu.be/blbLIUWS3Ko?si=yvgbB75Nr9Ekp9Ph)
 
 *Reducing the number of stages should improve performance.
 
@@ -39,6 +40,8 @@ Tuning
 * **Trk** - Applies keyboard tracking to the offset value
 * **Mod 1-8 ** - Per stage modulation 
 * **Glide 1-8** - per stage glide
+
+[Video Tutorial.](https://youtu.be/v_gF-LrZJuo?si=un0xif8Uw_ax58Oy)
 
 ## Gain 
 
@@ -105,6 +108,8 @@ Load and manage sample files.
 
 ![Sample Loading](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/waves.png)
 
+[Video Tutorial.](https://youtu.be/QzMKZoeWvho?si=Bw8_0DFWTm5UDlbX)
+
 ## Poly Mods 
 
 ![Mod A](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/modA.png)
@@ -116,7 +121,6 @@ Polyphonic modulators start with each key press.
 * **Modę** - switch between step, table and envelope modes
 * **One shot** - The modulator only plays once
 * **Steps** - set the number of stages in the step modulator
-
 
 
 ## Mono Mods
@@ -131,4 +135,4 @@ Polyphonic modulators start with each key press.
 * **Mod** - Modulate the tempo 
 * **Trig** - set a trigger source (free, on key press or another modulator)
 
-
+[Video Tutorial.](https://youtu.be/_8DQCq4XFdY?si=_aePoWeD5ldq57_U)
