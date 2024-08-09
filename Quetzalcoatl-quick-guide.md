@@ -67,6 +67,18 @@ Use the stages menu to switch between pages.
 * **Trk** - Applies keyboard tracking to the offset value
 * **Mod 1-8 ** - Per stage modulation 
 
+**Wavefolder**
+
+![Fold](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/Fold.png)
+
+When in fold mode the filter is switched with a wavefolder and a resonant low pass filter in placed at the end of the signal chain, as such the controls are somewhat different.
+
+* **Fold** - The 8 sliders control the amount of wavefolding on a single voice 
+* **Offset** - Offsets the relative position of each of the fold sliders
+* **Range** - The range of the wavefolder, at maximum the folder will go from near silence to extreme distortion.
+* **Cut** - The cutoff of the lowpass filter
+* **Q** - The resonance of the lowpass filter
+
 ### Overview
 
 ![Overview](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/overview.png)
@@ -86,6 +98,10 @@ Gives quick access to the main pitch, gain and filter controls.
 
 A multistage effect FX switchable between delay or chorus.
 
+### Delay
+
+![Amp](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/Delay.png)
+
 * **Time** - 8 sliders control the delay time
 * **Offset** - Offsets the relative position of each of the delay sliders (adjacent switch selects between free and synced modes)
 * **Time Mod** - modulates the delay time offset
@@ -95,6 +111,9 @@ A multistage effect FX switchable between delay or chorus.
 * **Feedback** - delay feedback 
 * **Mix** - mix between wet and dry
 
+### Chorus
+
+![Amp](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/Chorus.png)
 
 ## Files 
 
@@ -123,7 +142,6 @@ Polyphonic modulators start with each key press.
 * **Modę** - switch between step, table and envelope modes
 * **One shot** - The modulator only plays once
 * **Steps** - set the number of stages in the step modulator
-
 
 ## Mono Mods
 
