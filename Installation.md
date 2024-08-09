@@ -2,6 +2,12 @@
 
 1. Download the Plugin for your platform and the Quetzalcoatl_x_x_x_Samples.hr1 content file [https://github.com/publicsamples/Quetzalcoatl/releases](HERE).
 2. Extract the plugin zip and copy the plugin to your usual VST, or Audio Unit folder
+
+**Mac VST3**: Library/Application Support/Audio/Plug-Ins/VST3/
+**Mac Audio Unit**: Library/Application Support/Audio/Plug-Ins/Components/
+**Windows**: C:\Program Files\Common Files\VST3
+**Linux**: User/Home/vst3
+
 3. Launch Quetzalcoatl in you DAW
 4. When prompted install the Quetzalcoatl_x_x_x_Samples.hr1 content file by pressing Install Samples and following the instructions on screen
 5. Restart the plugin
