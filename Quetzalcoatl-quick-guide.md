@@ -25,11 +25,11 @@ Controls:
 
 *Reducing the number of stages should improve performance.
 
-STAGES
+## STAGES
 
 Use the stages menu to switch between pages.
 
-Tuning
+### Tuning
 
 ![Tuning](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/tuning.png)
 
@@ -40,12 +40,12 @@ Tuning
 * **Vel** - Applies velocity modulation to the offset value
 * **AT** - Applies channel aftertouch the offset value
 * **Trk** - Applies keyboard tracking to the offset value
-* **Mod 1-8 ** - Per stage modulation 
+* **Mod 1-8** - Per stage modulation 
 * **Glide 1-8** - per stage glide
 
 [Video Tutorial.](https://youtu.be/v_gF-LrZJuo?si=un0xif8Uw_ax58Oy)
 
-## Gain 
+### Gain 
 
 ![Gain](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/gain.png)
 
@@ -54,7 +54,7 @@ Tuning
 * **Mod 1-8** - Per stage modulation 
 * **Out 1-8** - Sets the output channel when using the Multi-output plugin 
 
-## Filter
+### Filter
 
 ![Filter](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/filter.png)
 
@@ -67,7 +67,7 @@ Tuning
 * **Trk** - Applies keyboard tracking to the offset value
 * **Mod 1-8 ** - Per stage modulation 
 
-## Overview
+### Overview
 
 ![Overview](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/overview.png)
 
@@ -82,9 +82,9 @@ Gives quick access to the main pitch, gain and filter controls.
 * **Vel** - Velocity modulation of the master volume
 * **Pan** - 8 sliders control the pan of each of the voices
 
-## Delay
+## FX
 
-A multistage delay FX 
+A multistage effect FX switchable between delay or chorus.
 
 * **Time** - 8 sliders control the delay time
 * **Offset** - Offsets the relative position of each of the delay sliders (adjacent switch selects between free and synced modes)
