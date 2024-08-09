@@ -5,8 +5,6 @@
 3. Launch Quetzalcoatl in you DAW
 4. When prompted install the Quetzalcoatl_x_x_x_Samples.hr1 content file by pressing Install Samples and following the instructions on screen
 
-![Crossfader](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/FactoryHr.png)
-
 5. Restart the plugin
 
 ## **Standard Plugin folder locations**
@@ -26,4 +24,4 @@
 3. Select an expansion to load it. Repeat to install more packs. (progress is displayed on blue bar the pops up at the bottom of the screen. If the load dialogue doesn't disappear straight away, don't worry just close it down).
 4. Restart the plugin
 
-![Crossfader](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/QuetzalcoatlExpansionInstall.png)
+![Expansions](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/QuetzalcoatlExpansionInstall.png)
