@@ -22,3 +22,5 @@
 2. Click on the Load Expansion button in the top left hand corner
 3. Select an expansion to load it. Repeat to install more packs. (progress is displayed on blue bar the pops up at the bottom of the screen. If the load dialogue doesn't disappear straight away, don't worry just close it down).
 4. Restart the plugin
+
+![Crossfader](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/QuetzalcoatlExpansionInstall.png)
