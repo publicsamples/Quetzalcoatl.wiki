@@ -14,10 +14,7 @@ Controls:
 * **Fade Mode** - Select one of five x-fade modes
 * **Stages** - Select between 8, 4 & 2 active voices*
 * **Smooth** - Smooths out the levels between crossfades
-* **Env 1** - Applies the XF ENV 1 modulator to the x-fade
-* **Env 2** - Applies the XF ENV 2 modulator to the x-fade
-* **Mod A** - Applies Mod A to the x-fade
-* **Mod B** - Applies Mod B to the x-fade
+* **Mod** - Applies modulation to the x-fade
 * **Vel** - Applies velocity modulation to the x-fade
 * **AT** - Applies channel aftertouch the x-fade
 * **Trk** - Applies keyboard tracking to the x-fade
@@ -36,7 +33,7 @@ Tuning
 * **Tuning** - The 8 sliders control the pitch of a single voice
 * **Pitch mode** - Select one of several pitch modes. These will lock (or not**) the pitch of the voice to  a particular scale or tuning. 
 * **Offset** - Offsets the relative position of each of the tuning sliders
-* **Mod** - Applies Mod B to the offset value
+* **Mod** - Applies modulation to the offset value
 * **Vel** - Applies velocity modulation to the offset value
 * **AT** - Applies channel aftertouch the offset value
 * **Trk** - Applies keyboard tracking to the offset value
@@ -50,18 +47,16 @@ Tuning
 * **Gain** - The 8 sliders control the gain (pre Xfade) of a single voice
 * **Offset** - Offsets the relative position of each of the gain sliders
 * **Mod 1-8** - Per stage modulation 
+* **Out 1-8** - Sets the output channel when using the Multi-output plugin 
 
 ## Filter
 
 ![Filter](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/filter.png)
 
 * **Cutoff** - The 8 sliders control the cutoff of a single voice
-* **Mode** - Select between low pass, high pass and band pass filter modes
+* **Mode** - Select between low pass, high pass, band pass, all pass, ring mod & fold filter modes
 * **Offset** - Offsets the relative position of each of the cutoff sliders
-* **Env 1** - Applies the Filter ENV 1 modulator to the cutoff offset
-* **Env 2** - Applies the Filter ENV 2 modulator to the cutoff offset
-* **Mod A** - Applies Mod A to the cutoff offset
-* **Mod B **- Applies Mod B to the cutoff offset
+* **Mod** - Applies Modulation to the cutoff offset
 * **Vel** - Applies velocity modulation to the offset value
 * **AT** - Applies channel aftertouch the offset value
 * **Trk** - Applies keyboard tracking to the offset value
@@ -72,12 +67,6 @@ Tuning
 ![Overview](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/overview.png)
 
 Gives quick access to the main pitch, gain and filter controls.
-
-## User tuning 
-
-![Tuning](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/usertuning.png)
-
-Used in conjunction with the user pitch mode. Set 16 pitches to create scales etc. Mode button switches between semi-tone and free adjustments.
 
 ## Amp 
 
@@ -106,7 +95,7 @@ A multistage delay FX
 
 ![Files](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/Files.png)
 
-* **Expansion** - Select an expansion pack to load
+* **Load Expansion** - Select an expansion pack to load
 * **Presets** - load, save and manage presets
 * **Samples** - Load multi-samples, change sample modes, import user waves and SFZs
 
@@ -115,31 +104,24 @@ A multistage delay FX
 Load and manage sample files.
 
 ![Sample Loading](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/waves.png)
-## Mod A 
+
+## Poly Mods 
 
 ![Mod A](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/modA.png)
 
-Select between the polyphonic modulation options available to the x-fade and filter. 
+Polyphonic modulators start with each key press.
 
 * **Tempo** - set the tempo of the step and LFO modulators 
 * **Div **- Divide the tempo rate
-* **Modę** - switch between step and LFO modes
+* **Modę** - switch between step, table and envelope modes
 * **One shot** - The modulator only plays once
 * **Steps** - set the number of stages in the step modulator
 
 
-## Envelopes
 
-![Envelopes](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/envs.png)
-
-* **Env 1** - A standard ADSR envelope
-* **Env 2** -  A Looping AR envelope
-
-## Mod B
+## Mono Mods
 
 ![Mod B](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/ModB.png)
-
-Select between 12 monophonic modulators 
 
 * **Tempo** - set the tempo of the step and LFO modulators 
 * **Div **- Divide the tempo rate
@@ -149,15 +131,4 @@ Select between 12 monophonic modulators
 * **Mod** - Modulate the tempo 
 * **Trig** - set a trigger source (free, on key press or another modulator)
 
-## Global 
-
-![Global](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/Global.png)
-
-* **Glide** - set a glide amount
-* **Time** - set the glide time
-* **Div** - divide the glide time
-* **Unison** - increase the number of voices played per key (beyond 2 and playback becomes monophonic)
-* **Detune** - detune the stacked voices 
-* **Spread** - pan the voices 
-* **Pitch mod** - modulates the global pitch 
 
