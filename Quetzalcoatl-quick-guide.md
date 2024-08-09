@@ -2,6 +2,8 @@ Quetzalcoatl is essentially 8 sample based synth voices stacked together with in
 
 VCO (sample) > VCA (pre XF Gain) > VCA (For X-Fade) > - Filter - VCA (envelope).
 
+In Quetzalcoatl, one of these voices is called a stage.  
+
 ## X-FADE
 
 ![Crossfader](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/xf.png)
