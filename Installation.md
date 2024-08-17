@@ -1,27 +1,23 @@
-## **Plugins**
+## Mac
 
-1. Download the Plugin for your platform and the Quetzalcoatl_x_x_x_Samples.hr1 content file [HERE](https://github.com/publicsamples/Quetzalcoatl/releases)
-2. Extract the plugin zip and copy the plugin to your usual VST, or Audio Unit folder
+1. Download the 2 multipart zip files found [here](https://github.com/publicsamples/Quetzalcoatl/releases/download/0.7.1/Quetzalcoatl.MacOS.VST3.AU.pkg.zip.001) & [here](https://github.com/publicsamples/Quetzalcoatl/releases/download/0.7.1/Quetzalcoatl.MacOS.VST3.AU.pkg.zip.002)
+2. Extract them by opening the file ending with .001 with [the Unarchiver](https://theunarchiver.com/)
+3. Run the extracted installer package 
+
+
+## **Windows**
+
+1. Download the Plugin ande Quetzalcoatl_x_x_x_Samples.hr1 content file [HERE](https://github.com/publicsamples/Quetzalcoatl/releases)
+2. Extract the plugin zip and copy the plugin to C:\Program Files\Common Files\VST3
 3. Launch Quetzalcoatl in you DAW
 4. When prompted install the Quetzalcoatl_x_x_x_Samples.hr1 content file by pressing Install Samples and following the instructions on screen
-
 5. Restart the plugin
 
-## **Standard Plugin folder locations**
+## **Linux**
 
-**Mac VST3**: Library/Application Support/Audio/Plug-Ins/VST3/
+1. Download the Plugin ande Quetzalcoatl_x_x_x_Samples.hr1 content file [HERE](https://github.com/publicsamples/Quetzalcoatl/releases)
+2. Extract the plugin zip and copy the plugin to User/Home/vst3 
+3. Launch Quetzalcoatl in you DAW
+4. When prompted install the Quetzalcoatl_x_x_x_Samples.hr1 content file by pressing Install Samples and following the instructions on screen
+5. Restart the plugin
 
-**Mac Audio Unit**: Library/Application Support/Audio/Plug-Ins/Components/
-
-**Windows**: C:\Program Files\Common Files\VST3
-
-**Linux**: User/Home/vst3 
-
-## **Expansions**
-
-1. Download one or more of the expansion packs (hr1 & hr2 files form a single pack)
-2. Click on the Load Expansion button in the top left hand corner
-3. Select an expansion to load it. Repeat to install more packs. (progress is displayed on blue bar the pops up at the bottom of the screen. If the load dialogue doesn't disappear straight away, don't worry just close it down).
-4. Restart the plugin
-
-![Expansions](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/QuetzalcoatlExpansionInstall.png)
