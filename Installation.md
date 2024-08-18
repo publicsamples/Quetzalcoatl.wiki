@@ -21,3 +21,4 @@
 4. When prompted install the Quetzalcoatl_x_x_x_Samples.hr1 content file by pressing Install Samples and following the instructions on screen
 5. Restart the plugin
 
+Quetzalcoatl is officially supported on Ubuntu 22+. Other OS' may, or may not work at this time. If you run into errors similar [to this](https://github.com/publicsamples/Quetzalcoatl/issues/11#issuecomment-2295180433) you may be able to fix it by installing and configuring xsettingsd. Check with your OS provider for precise instructions. You might also consider [compiling it yourself](https://github.com/publicsamples/Quetzalcoatl/wiki/Build-it-yourself). 
