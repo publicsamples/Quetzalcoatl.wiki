@@ -2,8 +2,6 @@
 
 - Clone or fork this repository
 - Open with [HISE](https://github.com/christophhart/HISE/tree/develop) (see the readme for build instructions)
-- Download the [sample content](https://github.com/publicsamples/Quetzalcoatl/releases/)
-- Copy the sample folder to Quetzalcoatl-main/Quetzalcoatl/Samples
 - Open the project in HISE
 - Load Quetzalcoatl.xml
 
@@ -31,4 +29,4 @@ If everything worked, you should have Projucer file at Quetzalcoatl/Quetzalcoatl
 Open this with Projucer
 Select 'save' from the file menu
 This will create a makefile in Quetzalcoatl/Quetzalcoatl/Binaries/Builds/LinuxMakefile/
-Navigate to this folder and run `make CONFIG=Release`
+Navigate to this folder and run `make CONFIG=Release` in a terminal
