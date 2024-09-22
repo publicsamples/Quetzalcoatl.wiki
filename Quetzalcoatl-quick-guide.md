@@ -91,12 +91,6 @@ Use the stages menu to switch between pages.
 * **Presets** - load, save and manage presets
 * **Samples** - Load multi-samples, change sample modes, import user waves and SFZs
 
-## Samples Page 
-
-Load and manage sample files.
-
-![Sample Loading](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/waves.png)
-
 [Video Tutorial.](https://youtu.be/QzMKZoeWvho?si=Bw8_0DFWTm5UDlbX)
 
 ## Poly Mods 
