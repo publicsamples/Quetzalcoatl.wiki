@@ -74,12 +74,6 @@ Use the stages menu to switch between pages.
 * **Cut** - The cutoff of the lowpass filter
 * **Q** - The resonance of the lowpass filter
 
-### Overview
-
-![Overview](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/overview.png)
-
-Gives quick access to the main pitch, gain and filter controls.
-
 ## Amp 
 
 ![Amp](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/Ampo.png)
