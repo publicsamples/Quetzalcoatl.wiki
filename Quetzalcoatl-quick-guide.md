@@ -68,10 +68,6 @@ Use the stages menu to switch between pages.
 
 **Wavefolder**
 
-![Fold](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/Fold.png)
-
-When in fold mode the filter is switched with a wavefolder and a resonant low pass filter in placed at the end of the signal chain, as such the controls are somewhat different.
-
 * **Fold** - The 8 sliders control the amount of wavefolding on a single voice 
 * **Offset** - Offsets the relative position of each of the fold sliders
 * **Range** - The range of the wavefolder, at maximum the folder will go from near silence to extreme distortion.
@@ -92,27 +88,6 @@ Gives quick access to the main pitch, gain and filter controls.
 * **Vol** - Controls master volume 
 * **Vel** - Velocity modulation of the master volume
 * **Pan** - 8 sliders control the pan of each of the voices
-
-## FX
-
-A multistage effect FX switchable between delay or chorus.
-
-### Delay
-
-![Amp](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/Delay.png)
-
-* **Time** - 8 sliders control the delay time
-* **Offset** - Offsets the relative position of each of the delay sliders (adjacent switch selects between free and synced modes)
-* **Time Mod** - modulates the delay time offset
-* **Div** - divide the delay time
-* **Cut** - Applies a low filter to the delay signal 
-* **Cut Mod** - modulates the cutoff
-* **Feedback** - delay feedback 
-* **Mix** - mix between wet and dry
-
-### Chorus
-
-![Amp](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/Chorus.png)
 
 ## Files 
 
