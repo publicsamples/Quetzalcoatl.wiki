@@ -25,8 +25,6 @@ Apply several different crossfading and layering effects to the 8 voices.
 
 ## STAGES
 
-Use the stages menu to switch between pages.
-
 ### Tuning
 
 ![Tuning](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/tuning.png)
@@ -38,9 +36,6 @@ Use the stages menu to switch between pages.
 * **Vel** - Applies velocity modulation to the offset value
 * **AT** - Applies channel aftertouch the offset value
 * **Trk** - Applies keyboard tracking to the offset value
-* **Mod 1-8** - Per stage modulation 
-* **Glide 1-8** - per stage glide
-* **Transpose** - Transposes stages by semi-tone. Values are updated on next keypress. These controls work even if pitch mode is set to off.  
 
 [Video Tutorial.](https://youtu.be/v_gF-LrZJuo?si=un0xif8Uw_ax58Oy)
 
@@ -50,8 +45,7 @@ Use the stages menu to switch between pages.
 
 * **Gain** - The 8 sliders control the gain (pre Xfade) of a single voice
 * **Offset** - Offsets the relative position of each of the gain sliders
-* **Mod 1-8** - Per stage modulation 
-* **Out 1-8** - Sets the output channel when using the Multi-output plugin 
+
 
 ### Filter
 
@@ -64,15 +58,18 @@ Use the stages menu to switch between pages.
 * **Vel** - Applies velocity modulation to the offset value
 * **AT** - Applies channel aftertouch the offset value
 * **Trk** - Applies keyboard tracking to the offset value
-* **Mod 1-8 ** - Per stage modulation 
+* **Fold** - Displays the wavefolder
 
 **Wavefolder**
 
-* **Fold** - The 8 sliders control the amount of wavefolding on a single voice 
-* **Offset** - Offsets the relative position of each of the fold sliders
-* **Range** - The range of the wavefolder, at maximum the folder will go from near silence to extreme distortion.
-* **Cut** - The cutoff of the lowpass filter
-* **Q** - The resonance of the lowpass filter
+* **Fold** - The amount of wavefolding (applied to all voices)
+* **Mod** - Modulates the fold
+* **SRC** - Sets the modulation source
+* **Mix** - Dry/wet control for the wavefolder
+* **Mod** - Modulates the mix controls
+* **SRC** - Sets the modulation source
+* **Mode** - Switches between 1 of 5 folding/shaping algorithms
+* **Pre/Post Filter** - places the wavefolder before or after the filter
 
 ## Amp 
 
@@ -83,13 +80,30 @@ Use the stages menu to switch between pages.
 * **Vel** - Velocity modulation of the master volume
 * **Pan** - 8 sliders control the pan of each of the voices
 
-## Files 
+## Samples and Modes 
 
 ![Files](https://github.com/publicsamples/Quetzalcoatl/blob/main/WikiImages/Files.png)
 
-* **Load Expansion** - Select an expansion pack to load
-* **Presets** - load, save and manage presets
-* **Samples** - Load multi-samples, change sample modes, import user waves and SFZs
+* **Mode** - Mod select between one of several sample playback modes. 
+* **Load All** - Loads a sample into all 8 layers
+* **Edit** - Displays edit parameters for the specified layer
+* **Load** - Loads sample into specified layer
+
+
+
+# Modes
+
+* **Wave** - Quetzalcoatl uses the built-in sound bank
+
+* **User** - User mode allows for importing wav & aif files into the plugin
+
+* **MultiSamples** - Loads multi-samples
+
+* **SFZ** - Import Sfz files
+
+* **Wavetable** - Instead of samples, each layer becomes a simple wavetable synth with additional controls
+
+
 
 [Video Tutorial.](https://youtu.be/QzMKZoeWvho?si=Bw8_0DFWTm5UDlbX)
 
@@ -113,7 +127,9 @@ Polyphonic modulators start with each key press.
 * **On/Off** - Turns the modulator on or off. Disabling mono mods can somewhat reduce CPU usage.
 * **Tempo** - set the tempo of the step and LFO modulators 
 * **Div **- Divide the tempo rate
-* **Modę** - switch between step and table modes
+* **Shape** - Switches between several LFO shapes
+* **Modifier** - modifies the LFO shape with one of several waveshapers
+* **Adjust** - Meta parameter that changes the behaviour of the modifier 
 * **One shot** - The modulator only plays once
 * **Steps** - set the number of stages in the step modulator
 * **Mod** - Modulate the tempo 
